@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Collins Chukwumalume – Full-stack developer</title>
+    <meta
+      name="description"
+      content="Backend-focused full-stack developer. I design and build APIs, authentication systems, multi-tenant SaaS platforms, and compilers."
+    />
+
+    <link rel="stylesheet" href="css.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Federant&family=Indie+Flower&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Collins Chukwumalume</h1>
+      <p class="lead">
+        Backend-focused full-stack developer. I design and build APIs,
+        authentication systems, multi-tenant SaaS platforms, and compilers... I
+        use AI to move faster, not to skip the fundamentals.
+      </p>
+      <ul class="links">
+        <li><a href="mailto:reachtocollins@gmail.com">Email</a></li>
+        <li><a href="https://github.com/3Triple-c">GitHub</a></li>
+        <li>
+          <a href="https://www.linkedin.com/in/collins-chukwumalume-6815662b3/"
+            >LinkedIn</a
+          >
+        </li>
+      </ul>
+    </header>
+    <p class="aside">Introvert by default, But rent had other plans.</p>
+    <main>
+      <section>
+        <h2>Experience</h2>
+
+        <div class="entry">
+          <h3>
+            Backend Developer,
+            <a href="https://ojobs.site">OJobs</a>
+          </h3>
+          <p>
+            Built authentication, student and organisation roles, organisation
+            verification, hashed API keys and private CV uploads for a student
+            opportunities platform.
+          </p>
+          <p class="stack">Next.js, Drizzle ORM, PostgreSQL, Better Auth</p>
+        </div>
+
+        <div class="entry">
+          <h3>Web Development and Security Instructor, Frankpowertech</h3>
+          <p class="meta">Oct 2026 to Nov 2026</p>
+          <p>
+            Taught web development and web security, and wrote the lesson notes
+            and reports.
+          </p>
+        </div>
+
+        <div class="entry">
+          <h3>Independent Full-Stack Developer</h3>
+          <p class="meta">3 years</p>
+          <p>
+            Design, build, test and deploy full-stack products, with secure REST
+            APIs, database schemas and access control.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+
+        <div class="entry">
+          <h3>
+            <a href="https://printime.vercel.app">Printime</a>
+          </h3>
+          <p class="meta">Live, source closed</p>
+          <p>
+            Document printing automation. Customers upload files, print shops
+            manage jobs, and Gotenberg handles conversion.
+          </p>
+          <p class="stack">
+            Next.js, Drizzle ORM, PostgreSQL, Gotenberg, Docker
+          </p>
+        </div>
+
+        <div class="entry">
+          <h3><a href="https://github.com/purposewalks9/raven">Raven</a></h3>
+          <p class="meta">Open-source contributor</p>
+          <p>
+            A compiler for a custom language, with a TypeScript front end and a
+            Rust core. My
+            <a href="https://github.com/purposewalks9/raven/pull/1"
+              >merged pull request</a
+            >
+            added the <code>rave</code> constant keyword, number and boolean
+            literals, and a scoped symbol table that catches duplicate
+            declarations. I also worked on the parser, lexer and formatter.
+          </p>
+          <p class="stack">TypeScript, Rust</p>
+        </div>
+
+        <div class="entry">
+          <h3>nx-inventory</h3>
+          <p class="meta">Paused after Phase 2</p>
+          <p>
+            A multi-tenant inventory platform for pharmacies, warehouses,
+            supermarkets and similar businesses.
+          </p>
+          <ul>
+            <li>
+              <strong>Multi-tenancy:</strong> row-level
+              <code>tenantId</code> isolation, with the tenant resolved from the
+              subdomain and cross-tenant ownership checks on writes.
+            </li>
+            <li>
+              <strong>Event architecture:</strong> replaced an unreliable
+              in-memory event bus with direct <code>processEvents()</code> calls
+              inside Server Actions, which fixed a serverless module-isolation
+              bug.
+            </li>
+            <li>
+              <strong>Schema redesign:</strong> split
+              <code>InventoryItem</code> (summary) from
+              <code>InventoryBatch</code> (detail) to work around a Prisma limit
+              on nullable compound unique keys. Every stock write updates both
+              in one transaction.
+            </li>
+          </ul>
+          <p class="stack">
+            Next.js, Prisma, PostgreSQL, Better Auth, Turborepo
+          </p>
+        </div>
+
+        <div class="entry">
+          <h3>
+            <a href="https://github.com/3Triple-c/Mediscore">Mediscore</a>
+          </h3>
+          <p>
+            A React app for building, previewing and printing A4 documents from
+            templates, with PDF download.
+          </p>
+          <p class="stack">React, jsPDF</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <dl>
+          <dt>Languages</dt>
+          <dd>JavaScript, TypeScript, SQL, Python (learning)</dd>
+          <dt>Backend</dt>
+          <dd>Node.js, Express.js, Next.js API routes, REST API design</dd>
+          <dt>Frontend</dt>
+          <dd>React, Next.js, HTML, CSS</dd>
+          <dt>Databases</dt>
+          <dd>PostgreSQL, MongoDB, Supabase, Drizzle ORM, Prisma</dd>
+          <dt>Security</dt>
+          <dd>
+            Better Auth, sessions, API keys, access control, input validation,
+            SQL injection, XSS, IDOR
+          </dd>
+          <dt>Tools</dt>
+          <dd>Git, GitHub, Docker, Vercel, pnpm, Linux</dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="entry">
+          <h3>BSc Software Engineering, Nnamdi Azikiwe University</h3>
+          <p class="meta">Expected 2027</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Open to backend and full-stack roles.
+        <a href="mailto:reachtocollins@gmail.com">reachtocollins@gmail.com</a>
+      </p>
+    </footer>
+  </body>
+</html>

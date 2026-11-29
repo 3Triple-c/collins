@@ -1,0 +1,138 @@
+:root {
+  --bg: #f4f6f8;
+  --ink: #14212b;
+  --muted: #5b6b78;
+  --accent: #0f6e6e;
+  --rule: #d5dce2;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans:
+    system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #22262d;
+    --ink: #e6edf2;
+    --muted: #8fa1af;
+    --accent: #c778dd;
+    --rule: #a4a7a7;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  background: var(--bg);
+}
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 4rem 1.5rem 3rem;
+  background: var(--bg);
+  color: var(--ink);
+  font: 1rem/1.6 var(--sans);
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+h1 {
+  margin: 0;
+  font: 700 clamp(2.25rem, 8vw, 3.5rem)/1.05 var(--serif);
+  letter-spacing: -0.02em;
+}
+.lead {
+  margin: 1rem 0 0;
+  font: 1.25rem/1.45 var(--serif);
+  max-width: 34rem;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+section {
+  margin-top: 3.5rem;
+}
+h2 {
+  margin: 0 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--rule);
+  font: 600 1.05rem/1.3 var(--sans);
+  color: var(--muted);
+}
+.entry {
+  margin: 0 0 1.75rem;
+}
+.entry:last-child {
+  margin-bottom: 0;
+}
+h3 {
+  margin: 0;
+  font: 700 1.2rem/1.3 var(--serif);
+}
+.meta {
+  margin: 0.1rem 0 0.4rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.entry p {
+  margin: 0.4rem 0 0;
+  max-width: 38rem;
+}
+.entry ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+  max-width: 38rem;
+}
+.entry li {
+  margin: 0.35rem 0;
+}
+.stack {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  gap: 0.6rem 1rem;
+}
+dt {
+  color: var(--muted);
+}
+dd {
+  margin: 0;
+}
+@media (max-width: 34rem) {
+  dl {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+  }
+  dd {
+    margin-bottom: 0.7rem;
+  }
+}
+footer {
+  margin-top: 4rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.aside {
+  font:
+    400 1.1rem/1 "Indie Flower",
+    cursive;
+  line-height: 1.5;
+}
